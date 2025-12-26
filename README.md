@@ -1,4 +1,4 @@
-# FSDAN
+# Frequency-Spatial Fusion for Efficient Image Super-Resolution: A Lightweight Distillation Attention Approach
 
 ## Environment in our experiments
 [python 3.10]
